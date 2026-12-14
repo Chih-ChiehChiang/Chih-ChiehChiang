@@ -1,6 +1,6 @@
 ## Hi, I'm Chih-Chieh (CC) Chiang 👋
 
-I am an experimental condensed matter physicist and a Postdoctoral Research Fellow in the [Department of Physics and Astronomy at Johns Hopkins University](https://physics-astronomy.jhu.edu/), working with Prof. C. L. Chien. I received my Ph.D. in Physics from National Taiwan University in 2024.
+I am an experimental condensed matter physicist and a Postdoctoral Research Fellow in the [Department of Physics and Astronomy at Johns Hopkins University](https://physics-astronomy.jhu.edu/). I received my Ph.D. in Physics from National Taiwan University in 2024.
 
 I build and measure superconducting and spintronic devices. That means about ten years of thin film growth, nanofabrication and low temperature transport, with a habit of asking whether a signal is real physics or a measurement artifact.
 
