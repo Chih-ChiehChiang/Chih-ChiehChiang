@@ -16,7 +16,7 @@ I build and measure superconducting and spintronic devices. That means about ten
 |---|---|
 | Deposition | Magnetron sputtering, thermal evaporation |
 | Lithography and etching | Electron-beam lithography, photolithography, F- and Cl-based plasma etching |
-| Measurement | Cryogenic electrical transport, PPMS, harmonic Hall, magnetotransport, flux quantization, Shapiro steps |
+| Measurement | Cryogenic electrical transport, PPMS, harmonic Hall, magnetotransport, flux quantization|
 | Characterization | AFM, SEM, STEM-EDS, XRD and reciprocal space mapping |
 | Analysis | Python (NumPy, SciPy, Matplotlib) for data analysis, fitting and FFT of oscillation data |
 
